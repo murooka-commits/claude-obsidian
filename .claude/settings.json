@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "obsidian-vault": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@bitbonsai/mcpvault@latest", "C:\\Users\\yuich\\OneDrive\\Desktop\\claude-obsidian"]
+    }
+  }
+}

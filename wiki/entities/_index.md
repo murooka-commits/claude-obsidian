@@ -41,3 +41,5 @@ All entity pages — people, organizations, products, and tools.
 ---
 
 ## Add new entities here as they are identified during ingests.
+* [[wiki/entities/cpstyle-hachioji|🏢 CPSTYLE八王子（コアプロファイル）]] — 全ての情報をマネタイズする最上位拠点
+* 
